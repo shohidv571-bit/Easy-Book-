@@ -1,0 +1,74 @@
+/* পুরো বডি ডিজাইন */
+body {
+    font-family: 'SolaimanLipi', Arial, sans-serif;
+    background-color: #fefae0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.game-container {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+}
+
+/* স্ক্রিন কন্ট্রোল */
+.hidden { display: none; }
+.screen { transition: all 0.5s ease; }
+
+/* ওয়েলকাম স্ক্রিন লোগো */
+.welcome-logo {
+    width: 150px;
+    height: 150px;
+    border-radius: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* স্টার্ট বাটন ডিজাইন */
+#start-btn {
+    background-color: #d4a373;
+    color: white;
+    padding: 15px 40px;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: transform 0.2s;
+}
+
+#start-btn:active { transform: scale(0.95); }
+
+/* কুইজ ইমেজ ডিজাইন */
+.question-img {
+    width: 100%;
+    max-height: 250px;
+    object-fit: contain;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* অপশন বাটন */
+#options-container button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 2px solid #faedcd;
+    border-radius: 8px;
+    background: #fefae0;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+#options-container button:hover { background: #d4a373; color: white; }
